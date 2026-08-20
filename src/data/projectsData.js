@@ -3,12 +3,13 @@ export const projectsData = [
     id: "ai-expense-tracker",
     title: "AI Expense Tracker",
     status: "Featured Project",
-    statusType: "completed", // 'featured' | 'in-progress' | 'planned'
+    statusType: "completed",
     shortDescription:
       "Full-stack expense and income tracker with interactive charts, category budgeting, and smart analytics summary.",
     techStack: ["React", "Spring Boot", "Java", "Tailwind CSS", "MySQL", "Chart.js"],
-    githubUrl: "https://github.com/amanpujara/ai-expense-tracker",
-    liveDemoUrl: "", // Editable placeholder
+    githubUrl: "https://github.com/amanpujara",
+    profileUrl: "https://github.com/amanpujara",
+    liveDemoUrl: "",
     hasLiveDemo: false,
     problem:
       "Managing personal finances across multiple dynamic spending categories often leads to unorganized tracking, manual calculation errors, and a lack of visual trend analysis.",
@@ -45,7 +46,8 @@ export const projectsData = [
     shortDescription:
       "A curated repository of practical Java projects demonstrating Core Java, OOP principles, Collections, and Exception Handling.",
     techStack: ["Java", "OOP", "Collections API", "IntelliJ IDEA"],
-    githubUrl: "https://github.com/amanpujara/java-core-showcase",
+    githubUrl: "https://github.com/amanpujara",
+    profileUrl: "https://github.com/amanpujara",
     liveDemoUrl: "",
     hasLiveDemo: false,
     problem:
@@ -79,7 +81,8 @@ export const projectsData = [
     shortDescription:
       "Database schema design and analytical SQL query suite for analyzing retail sales data, customer retention, and revenue metrics.",
     techStack: ["SQL", "MySQL", "Database Design", "ER Diagrams"],
-    githubUrl: "https://github.com/amanpujara/sql-sales-analytics",
+    githubUrl: "https://github.com/amanpujara",
+    profileUrl: "https://github.com/amanpujara",
     liveDemoUrl: "",
     hasLiveDemo: false,
     problem:
@@ -112,7 +115,8 @@ export const projectsData = [
     shortDescription:
       "Full-stack CRUD application connecting a React frontend with a Spring Boot REST API and MySQL database.",
     techStack: ["Java", "Spring Boot", "React", "MySQL", "REST APIs"],
-    githubUrl: "https://github.com/amanpujara/employee-management-system",
+    githubUrl: "https://github.com/amanpujara",
+    profileUrl: "https://github.com/amanpujara",
     liveDemoUrl: "",
     hasLiveDemo: false,
     problem:

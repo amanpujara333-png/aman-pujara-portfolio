@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FileText, Download, Eye, CheckCircle2, AlertCircle, X, Sparkles } from 'lucide-react';
+import { FileText, Download, ExternalLink, Eye, AlertCircle, X } from 'lucide-react';
 import { personalData } from '../data/personalData';
-import confetti from 'canvas-confetti';
 
 export default function ResumeSection() {
   const [downloading, setDownloading] = useState(false);
@@ -10,13 +9,6 @@ export default function ResumeSection() {
 
   const handleDownload = () => {
     setDownloading(true);
-    // Fire festive confetti animation
-    confetti({
-      particleCount: 80,
-      spread: 70,
-      origin: { y: 0.6 }
-    });
-
     const link = document.createElement('a');
     link.href = personalData.resumePath;
     link.download = 'Aman_Pujara_Resume.pdf';
@@ -24,7 +16,11 @@ export default function ResumeSection() {
     link.click();
     document.body.removeChild(link);
 
-    setTimeout(() => setDownloading(false), 2500);
+    setTimeout(() => setDownloading(false), 2000);
+  };
+
+  const handleOpenInNewTab = () => {
+    window.open(personalData.resumePath, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -42,7 +38,7 @@ export default function ResumeSection() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Content */}
-            <div className="lg:col-span-8 space-y-4">
+            <div className="lg:col-span-7 space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-mono">
                 <FileText className="w-3.5 h-3.5" /> Official Resume Document
               </div>
@@ -50,33 +46,41 @@ export default function ResumeSection() {
                 Curriculum Vitae & <span className="gradient-text">Professional Summary</span>
               </h3>
               <p className="text-sm sm:text-base text-slate-300 light:text-slate-700 leading-relaxed max-w-2xl">
-                Looking for detailed information on academic coursework, Aptara XML achievements, Java projects, and database skills? Download my complete resume.
+                Review my academic foundation, Aptara content publishing / XML experience, Java projects, and database skills.
               </p>
 
               <div className="p-3.5 rounded-xl bg-slate-950/80 light:bg-slate-200/80 border border-slate-800 light:border-slate-300 text-xs font-mono text-slate-400 light:text-slate-600 flex items-start gap-2 max-w-xl">
                 <AlertCircle className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Setup Note for Aman:</strong> Place your real PDF file named <code className="text-cyan-400">resume.pdf</code> inside the <code className="text-cyan-400">public/</code> directory so employers receive your official CV!
+                  The button points directly to <code className="text-cyan-400">public/resume.pdf</code>. Replace this file with your physical resume PDF to keep it updated.
                 </span>
               </div>
             </div>
 
             {/* Right Buttons */}
-            <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center">
+            <div className="lg:col-span-5 flex flex-col gap-3 justify-center">
               <button
                 onClick={handleDownload}
-                className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-cyan-500/25 transition-all transform hover:-translate-y-0.5"
+                className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/25 transition-all transform hover:-translate-y-0.5"
               >
-                <Download className="w-5 h-5" />
+                <Download className="w-4 h-4" />
                 <span>{downloading ? 'Downloading Resume...' : 'Download Resume (PDF)'}</span>
               </button>
 
               <button
-                onClick={() => setShowPreviewModal(true)}
-                className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-slate-900/90 light:bg-slate-200 border border-slate-700 light:border-slate-300 text-slate-200 light:text-slate-800 hover:text-cyan-400 text-sm font-semibold transition-colors"
+                onClick={handleOpenInNewTab}
+                className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900/90 light:bg-slate-200 border border-slate-700 light:border-slate-300 text-slate-200 light:text-slate-800 hover:text-cyan-400 text-sm font-semibold transition-colors"
               >
-                <Eye className="w-5 h-5 text-cyan-400" />
-                <span>View Resume Preview</span>
+                <ExternalLink className="w-4 h-4 text-cyan-400" />
+                <span>Open Resume in New Tab</span>
+              </button>
+
+              <button
+                onClick={() => setShowPreviewModal(true)}
+                className="w-full inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-mono text-slate-400 hover:text-cyan-400 transition-colors"
+              >
+                <Eye className="w-3.5 h-3.5 text-slate-400" />
+                <span>Quick Document Preview</span>
               </button>
             </div>
           </div>
@@ -105,12 +109,20 @@ export default function ResumeSection() {
                 <div className="flex items-center gap-2 text-sm font-mono text-slate-200">
                   <FileText className="w-4 h-4 text-cyan-400" /> Aman_Pujara_Resume.pdf
                 </div>
-                <button
-                  onClick={() => setShowPreviewModal(false)}
-                  className="p-2 rounded-xl bg-slate-800 text-slate-400 hover:text-white"
-                >
-                  <X className="w-5 h-5" />
-                </button>
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={handleOpenInNewTab}
+                    className="px-3 py-1 rounded-lg bg-slate-800 text-xs font-mono text-cyan-400 hover:bg-slate-700 flex items-center gap-1"
+                  >
+                    Open New Tab <ExternalLink className="w-3 h-3" />
+                  </button>
+                  <button
+                    onClick={() => setShowPreviewModal(false)}
+                    className="p-1.5 rounded-xl bg-slate-800 text-slate-400 hover:text-white"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
               </div>
 
               <div className="flex-1 w-full bg-slate-950 flex items-center justify-center p-4">

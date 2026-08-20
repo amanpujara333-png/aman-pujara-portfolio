@@ -6,9 +6,7 @@ import {
   Server,
   Database,
   Wrench,
-  FileCode,
-  Sparkles,
-  CheckCircle
+  CheckCircle2
 } from 'lucide-react';
 import { skillsCategories } from '../data/skillsData';
 
@@ -24,25 +22,10 @@ const getCategoryIcon = (iconName) => {
     case 'Database':
       return <Database className="w-5 h-5 text-blue-400" />;
     case 'Wrench':
-      return <Wrench className="w-5 h-5 text-purple-400" />;
-    case 'FileCode':
-      return <FileCode className="w-5 h-5 text-rose-400" />;
+      return <Wrench className="w-5 h-5 text-orange-400" />;
     default:
       return <Code2 className="w-5 h-5 text-cyan-400" />;
   }
-};
-
-const getBadgeStyle = (level) => {
-  if (level.includes('Proficient')) {
-    return 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30';
-  }
-  if (level.includes('Building') || level.includes('Learning')) {
-    return 'bg-cyan-500/10 text-cyan-400 border-cyan-500/30';
-  }
-  if (level.includes('Practicing')) {
-    return 'bg-sky-500/10 text-sky-400 border-sky-500/30';
-  }
-  return 'bg-purple-500/10 text-purple-400 border-purple-500/30';
 };
 
 export default function Skills() {
@@ -55,10 +38,10 @@ export default function Skills() {
             Technical Stack
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-100 light:text-slate-900 tracking-tight">
-            Skills & <span className="gradient-text">Competencies</span>
+            Technical Skills & <span className="gradient-text">Competencies</span>
           </h2>
           <p className="text-sm sm:text-base text-slate-400 light:text-slate-600 mt-2 max-w-xl">
-            Categorized technical stack based on active development, practical projects, and professional background.
+            Categorized tools and technologies based on academic background, professional experience, and practical application projects.
           </p>
           <div className="w-16 h-1 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full mt-4" />
         </div>
@@ -95,16 +78,9 @@ export default function Skills() {
                       <span className={`font-semibold text-sm sm:text-base ${skill.color}`}>
                         {skill.name}
                       </span>
-                      <span
-                        className={`text-[11px] font-mono px-2 py-0.5 rounded-md border ${getBadgeStyle(
-                          skill.level
-                        )}`}
-                      >
-                        {skill.level}
-                      </span>
                     </div>
                     <p className="text-xs text-slate-400 light:text-slate-600 mt-1 leading-snug">
-                      {skill.desc}
+                      {skill.level}
                     </p>
                   </div>
                 ))}

@@ -8,7 +8,8 @@ import {
   Sparkles,
   CheckCircle2,
   ArrowRight,
-  Download
+  Download,
+  ExternalLink
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
 import { personalData } from '../data/personalData';
@@ -20,13 +21,13 @@ const codeTabs = [
     language: 'java',
     content: `public class DeveloperProfile {
     private String name = "Aman Pujara";
-    private String education = "BCA Graduate (Graphic Era)";
-    private String currentRole = "Content Publishing @ Aptara";
+    private String education = "BCA Graduate (Graphic Era University)";
+    private String currentRole = "Content Publishing / XML @ Aptara";
     private String targetRole = "Software Developer / Java Backend";
-    private String[] coreSkills = {"Java", "SQL", "Spring Boot", "React"};
+    private String[] coreLearning = {"Java", "SQL", "Spring Boot", "React"};
 
-    public boolean isActivelyBuilding() {
-        return true; // Continuously learning & shipping projects
+    public boolean isBuildingProjects() {
+        return true; // Actively developing software skills through practical projects
     }
 }`
   },
@@ -36,36 +37,37 @@ const codeTabs = [
     language: 'json',
     content: `{
   "developer": "Aman Pujara",
-  "status": "Transitioning to Software Engineering",
-  "primary_languages": ["Java", "SQL", "JavaScript"],
+  "background": "BCA Graduate",
+  "current_role": "Content Publishing / XML",
+  "target_direction": "Software Development / Java Backend",
+  "languages": ["Java", "JavaScript", "SQL"],
   "backend": ["Spring Boot", "REST APIs", "MySQL"],
   "frontend": ["React", "Tailwind CSS", "HTML/CSS"],
-  "content_tech": ["XML", "DTD Schemas"],
-  "tools": ["Git", "IntelliJ IDEA", "VS Code"]
+  "tools": ["Git", "GitHub", "IntelliJ IDEA", "VS Code"]
 }`
   },
   {
     id: 'sql',
-    filename: 'career_query.sql',
+    filename: 'career_focus.sql',
     language: 'sql',
-    content: `-- Transitioning toward Java Backend & Full Stack
-SELECT candidate_name, degree, current_experience, learning_stack
-FROM tech_aspirants
+    content: `-- Positioning: BCA Graduate developing Java & SQL skills
+SELECT candidate_name, degree, current_company, active_learning
+FROM software_aspirants
 WHERE degree = 'BCA'
-  AND current_company = 'Aptara'
-  AND active_skills IN ('Java', 'Spring Boot', 'SQL', 'React')
-ORDER BY commitment_level DESC;`
+  AND current_role = 'Content Publishing / XML'
+  AND learning_stack IN ('Java', 'SQL', 'Spring Boot', 'React')
+ORDER BY practical_projects DESC;`
   }
 ];
 
 export default function Hero() {
   const [activeTab, setActiveTab] = useState('java');
-  const [copied, setCopied] = useState(false);
+  const [downloading, setDownloading] = useState(false);
 
   const currentTabContent = codeTabs.find((tab) => tab.id === activeTab);
 
   const handleDownloadResume = () => {
-    // Trigger download
+    setDownloading(true);
     const link = document.createElement('a');
     link.href = personalData.resumePath;
     link.download = 'Aman_Pujara_Resume.pdf';
@@ -73,8 +75,11 @@ export default function Hero() {
     link.click();
     document.body.removeChild(link);
 
-    setCopied(true);
-    setTimeout(() => setCopied(false), 3000);
+    setTimeout(() => setDownloading(false), 2000);
+  };
+
+  const handleOpenResumeInNewTab = () => {
+    window.open(personalData.resumePath, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -120,7 +125,7 @@ export default function Hero() {
               {personalData.supportingText}
             </p>
 
-            {/* Quick highlight points */}
+            {/* Honest background summary bullet points */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
               <div className="flex items-center gap-2 text-sm text-slate-300 light:text-slate-700">
                 <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
@@ -132,16 +137,16 @@ export default function Hero() {
               </div>
               <div className="flex items-center gap-2 text-sm text-slate-300 light:text-slate-700">
                 <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
-                <span>Java Backend & Spring Boot</span>
+                <span>Core Java & SQL Development</span>
               </div>
               <div className="flex items-center gap-2 text-sm text-slate-300 light:text-slate-700">
                 <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
-                <span>SQL Databases & React Frontend</span>
+                <span>Spring Boot & React Projects</span>
               </div>
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-wrap items-center gap-4 pt-4">
+            <div className="flex flex-wrap items-center gap-3.5 pt-4">
               <a
                 href="#projects"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 transition-all duration-300 transform hover:-translate-y-0.5"
@@ -157,16 +162,26 @@ export default function Hero() {
                 className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-slate-900/90 light:bg-slate-100 border border-slate-700 light:border-slate-300 text-slate-200 light:text-slate-800 hover:text-cyan-400 light:hover:text-cyan-600 hover:border-cyan-500/50 text-sm font-semibold transition-all duration-200"
               >
                 <GithubIcon className="w-4 h-4" />
-                <span>GitHub</span>
+                <span>View My GitHub</span>
               </a>
 
-              <button
-                onClick={handleDownloadResume}
-                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-slate-900/90 light:bg-slate-100 border border-slate-700 light:border-slate-300 text-slate-200 light:text-slate-800 hover:text-cyan-400 light:hover:text-cyan-600 hover:border-cyan-500/50 text-sm font-semibold transition-all duration-200"
-              >
-                <Download className="w-4 h-4 text-cyan-400" />
-                <span>{copied ? 'Downloading...' : 'Download Resume'}</span>
-              </button>
+              <div className="flex items-center gap-1">
+                <button
+                  onClick={handleDownloadResume}
+                  className="inline-flex items-center gap-2 px-4 py-3.5 rounded-l-xl bg-slate-900/90 light:bg-slate-100 border border-slate-700 light:border-slate-300 border-r-0 text-slate-200 light:text-slate-800 hover:text-cyan-400 text-sm font-semibold transition-all duration-200"
+                  title="Download PDF Resume"
+                >
+                  <Download className="w-4 h-4 text-cyan-400" />
+                  <span>{downloading ? 'Downloading...' : 'Resume PDF'}</span>
+                </button>
+                <button
+                  onClick={handleOpenResumeInNewTab}
+                  className="inline-flex items-center p-3.5 rounded-r-xl bg-slate-900/90 light:bg-slate-100 border border-slate-700 light:border-slate-300 text-slate-400 hover:text-cyan-400 text-sm font-semibold transition-all duration-200"
+                  title="Open Resume in New Browser Tab"
+                >
+                  <ExternalLink className="w-4 h-4" />
+                </button>
+              </div>
             </div>
           </motion.div>
 
@@ -185,7 +200,7 @@ export default function Hero() {
                   <div className="w-3 h-3 rounded-full bg-amber-500/80" />
                   <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
                   <span className="ml-2 text-xs text-slate-400 flex items-center gap-1.5 font-sans">
-                    <Terminal className="w-3.5 h-3.5 text-cyan-400" /> aman-pujara-portfolio ~ zsh
+                    <Terminal className="w-3.5 h-3.5 text-cyan-400" /> aman-pujara-profile ~ zsh
                   </span>
                 </div>
               </div>
@@ -210,7 +225,7 @@ export default function Hero() {
 
               {/* Code Content View */}
               <div className="p-4 sm:p-5 text-slate-300 overflow-x-auto leading-relaxed max-h-80 sm:max-h-96">
-                <pre className="text-slate-200 font-mono text-xs sm:text-xs">
+                <pre className="text-slate-200 font-mono text-xs">
                   <code>{currentTabContent.content}</code>
                 </pre>
               </div>
@@ -218,7 +233,7 @@ export default function Hero() {
               {/* Terminal Footer Status */}
               <div className="bg-slate-900/80 light:bg-slate-950 px-4 py-2 border-t border-slate-800/80 light:border-slate-800 flex items-center justify-between text-xs text-slate-400 font-mono">
                 <span className="flex items-center gap-1 text-emerald-400">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400"></span> Live Status: Ready for Dev Roles
+                  <span className="w-2 h-2 rounded-full bg-emerald-400"></span> BCA Graduate | Learning & Building
                 </span>
                 <span className="text-slate-500">UTF-8</span>
               </div>

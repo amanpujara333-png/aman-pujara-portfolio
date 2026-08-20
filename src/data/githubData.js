@@ -1,10 +1,8 @@
-// Simulated activity intensity values (0: none, 1: low, 2: medium, 3: high, 4: peak)
-// 52 weeks x 7 days = 364 data points
+// Activity timeline visualization values (0-4 intensity scale)
 const generateActivityData = () => {
   const data = [];
   const days = 364;
   for (let i = 0; i < days; i++) {
-    // Generate higher concentration of activity in recent months
     const monthFactor = i / days;
     const rand = Math.random();
     let level = 0;
@@ -31,7 +29,7 @@ export const githubData = {
       language: "Java / React",
       stars: 4,
       forks: 1,
-      url: "https://github.com/amanpujara/ai-expense-tracker"
+      url: "https://github.com/amanpujara"
     },
     {
       name: "java-core-showcase",
@@ -39,7 +37,7 @@ export const githubData = {
       language: "Java",
       stars: 3,
       forks: 0,
-      url: "https://github.com/amanpujara/java-core-showcase"
+      url: "https://github.com/amanpujara"
     },
     {
       name: "sql-sales-analytics",
@@ -47,7 +45,7 @@ export const githubData = {
       language: "SQL",
       stars: 2,
       forks: 0,
-      url: "https://github.com/amanpujara/sql-sales-analytics"
+      url: "https://github.com/amanpujara"
     },
     {
       name: "aman-pujara-portfolio",
@@ -55,7 +53,7 @@ export const githubData = {
       language: "JavaScript / React",
       stars: 5,
       forks: 2,
-      url: "https://github.com/amanpujara/aman-pujara-portfolio"
+      url: "https://github.com/amanpujara"
     }
   ]
 };

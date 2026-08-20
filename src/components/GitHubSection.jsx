@@ -68,7 +68,7 @@ export default function GitHubSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 light:bg-slate-100 hover:bg-slate-800 light:hover:bg-slate-200 text-cyan-400 font-semibold text-xs sm:text-sm border border-slate-800 light:border-slate-300 transition-colors"
             >
-              <span>Visit GitHub Profile</span>
+              <span>View My GitHub</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>

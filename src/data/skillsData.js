@@ -1,52 +1,43 @@
 export const skillsCategories = [
   {
-    category: "Programming Languages",
+    category: "Languages",
     iconName: "Code2",
     skills: [
-      { name: "Java", level: "Practicing", desc: "Core Java, OOP, Collections, Exception Handling", color: "text-amber-500" },
-      { name: "JavaScript (ES6+)", level: "Practicing", desc: "DOM manipulation, Async/Await, ES Modules", color: "text-yellow-400" },
-      { name: "SQL", level: "Practicing", desc: "Queries, Joins, Aggregations, Table Design", color: "text-cyan-400" }
+      { name: "Java", level: "Core Java, OOP, Collections", color: "text-amber-400" },
+      { name: "JavaScript", level: "ES6+, DOM, Async/Fetch", color: "text-yellow-400" },
+      { name: "SQL", level: "Queries, Joins, Aggregations", color: "text-cyan-400" }
     ]
   },
   {
-    category: "Frontend Development",
+    category: "Frontend",
     iconName: "Layout",
     skills: [
-      { name: "React", level: "Building", desc: "Components, Hooks, State Management, Router", color: "text-sky-400" },
-      { name: "Tailwind CSS", level: "Building", desc: "Responsive Design, Flexbox/Grid, Dark Mode", color: "text-teal-400" },
-      { name: "HTML5 & CSS3", level: "Proficient", desc: "Semantic Markup, Modern Layouts, Flexbox", color: "text-orange-400" }
+      { name: "React", level: "Components, Hooks, State", color: "text-sky-400" },
+      { name: "HTML & CSS", level: "Semantic Structure, Flexbox/Grid", color: "text-orange-400" },
+      { name: "Tailwind CSS", level: "Utility Styling, Dark Mode", color: "text-teal-400" }
     ]
   },
   {
-    category: "Backend Development",
+    category: "Backend",
     iconName: "Server",
     skills: [
-      { name: "Spring Boot", level: "Learning & Building", desc: "REST Controllers, Dependency Injection, JPA", color: "text-emerald-400" },
-      { name: "REST APIs", level: "Practicing", desc: "HTTP Methods, JSON formatting, Postman testing", color: "text-blue-400" }
+      { name: "Spring Boot", level: "REST Controllers, JPA Repositories", color: "text-emerald-400" }
     ]
   },
   {
-    category: "Database & Storage",
+    category: "Database",
     iconName: "Database",
     skills: [
-      { name: "MySQL", level: "Practicing", desc: "Relational modeling, Primary/Foreign Keys, DDL/DML", color: "text-blue-500" },
-      { name: "MongoDB", level: "Exploring", desc: "NoSQL collections, JSON-like document storage", color: "text-green-500" }
+      { name: "MySQL", level: "Relational Schemas, Primary/Foreign Keys", color: "text-blue-400" },
+      { name: "MongoDB", level: "NoSQL Document Storage Basics", color: "text-green-400" }
     ]
   },
   {
-    category: "Development Tools",
+    category: "Tools & Content Tech",
     iconName: "Wrench",
     skills: [
-      { name: "Git & GitHub", level: "Practicing", desc: "Version Control, Branching, Commits, Pull Requests", color: "text-orange-500" },
-      { name: "IntelliJ IDEA", level: "Primary IDE", desc: "Java Development, Spring Boot Setup, Debugging", color: "text-purple-400" },
-      { name: "VS Code", level: "Primary IDE", desc: "Frontend Development, Extension Ecosystem", color: "text-blue-400" }
-    ]
-  },
-  {
-    category: "Content Technologies",
-    iconName: "FileCode",
-    skills: [
-      { name: "XML", level: "Proficient", desc: "Structured markup, DTD validation, digital publishing", color: "text-rose-400" }
+      { name: "Git & GitHub", level: "Version Control, Commits, Repositories", color: "text-orange-500" },
+      { name: "XML", level: "Structured Content & Schema Processing", color: "text-rose-400" }
     ]
   }
 ];
