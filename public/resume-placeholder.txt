@@ -1,8 +1,0 @@
-Aman Pujara - Resume Placeholder
-====================================
-This is a placeholder file for Aman Pujara's resume.
-To replace this with your actual PDF resume:
-1. Save your resume PDF file as 'resume.pdf'
-2. Place it inside the 'public/' directory of this project:
-   public/resume.pdf
-3. The 'Download Resume' button on your portfolio will automatically download your actual resume file.

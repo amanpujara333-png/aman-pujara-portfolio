@@ -38,22 +38,25 @@
   background: #06b6d4;
 }
 
-/* Glassmorphism & Card Styles */
+/* Glassmorphism & GPU Acceleration */
 .glass-card {
   background-color: var(--bg-card);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-card);
+  transform: translateZ(0);
+  will-change: transform, opacity;
 }
 
 .glass-nav {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
+  transform: translateZ(0);
 }
 
 /* Glow animations & hover utilities */
 .glow-on-hover {
-  transition: all 0.3s ease;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
 }
 
 .glow-on-hover:hover {
@@ -72,16 +75,18 @@
   -webkit-text-fill-color: transparent;
 }
 
-.gradient-border {
-  position: relative;
-  border-radius: 0.75rem;
-  background: linear-gradient(var(--bg-main), var(--bg-main)) padding-box,
-              linear-gradient(135deg, rgba(56, 189, 248, 0.4), rgba(129, 140, 248, 0.4)) border-box;
-  border: 1px solid transparent;
-}
-
 /* Smooth Focus states */
 :focus-visible {
   outline: 2px solid #06b6d4;
   outline-offset: 2px;
+}
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
