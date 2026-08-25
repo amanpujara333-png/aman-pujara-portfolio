@@ -16,8 +16,8 @@ const generateActivityData = () => {
 };
 
 export const githubData = {
-  username: "amanpujara",
-  profileUrl: "https://github.com/amanpujara",
+  username: "amanpujara333-png",
+  profileUrl: "https://github.com/amanpujara333-png",
   bio: "BCA Graduate | Java, SQL, Spring Boot & React Developer",
   publicRepos: 8,
   totalContributionsThisYear: 384,
@@ -29,7 +29,7 @@ export const githubData = {
       language: "Java / React",
       stars: 4,
       forks: 1,
-      url: "https://github.com/amanpujara"
+      url: "https://github.com/amanpujara333-png/aman-pujara-portfolio"
     },
     {
       name: "java-core-showcase",
@@ -37,7 +37,7 @@ export const githubData = {
       language: "Java",
       stars: 3,
       forks: 0,
-      url: "https://github.com/amanpujara"
+      url: "https://github.com/amanpujara333-png"
     },
     {
       name: "sql-sales-analytics",
@@ -45,7 +45,7 @@ export const githubData = {
       language: "SQL",
       stars: 2,
       forks: 0,
-      url: "https://github.com/amanpujara"
+      url: "https://github.com/amanpujara333-png"
     },
     {
       name: "aman-pujara-portfolio",
@@ -53,7 +53,7 @@ export const githubData = {
       language: "JavaScript / React",
       stars: 5,
       forks: 2,
-      url: "https://github.com/amanpujara"
+      url: "https://github.com/amanpujara333-png/aman-pujara-portfolio"
     }
   ]
 };

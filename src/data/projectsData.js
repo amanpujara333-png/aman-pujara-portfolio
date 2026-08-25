@@ -7,8 +7,8 @@ export const projectsData = [
     shortDescription:
       "Full-stack expense and income tracker with interactive charts, category budgeting, and smart analytics summary.",
     techStack: ["React", "Spring Boot", "Java", "Tailwind CSS", "MySQL", "Chart.js"],
-    githubUrl: "https://github.com/amanpujara",
-    profileUrl: "https://github.com/amanpujara",
+    githubUrl: "https://github.com/amanpujara333-png",
+    profileUrl: "https://github.com/amanpujara333-png",
     liveDemoUrl: "",
     hasLiveDemo: false,
     problem:
@@ -46,8 +46,8 @@ export const projectsData = [
     shortDescription:
       "A curated repository of practical Java projects demonstrating Core Java, OOP principles, Collections, and Exception Handling.",
     techStack: ["Java", "OOP", "Collections API", "IntelliJ IDEA"],
-    githubUrl: "https://github.com/amanpujara",
-    profileUrl: "https://github.com/amanpujara",
+    githubUrl: "https://github.com/amanpujara333-png",
+    profileUrl: "https://github.com/amanpujara333-png",
     liveDemoUrl: "",
     hasLiveDemo: false,
     problem:
@@ -81,8 +81,8 @@ export const projectsData = [
     shortDescription:
       "Database schema design and analytical SQL query suite for analyzing retail sales data, customer retention, and revenue metrics.",
     techStack: ["SQL", "MySQL", "Database Design", "ER Diagrams"],
-    githubUrl: "https://github.com/amanpujara",
-    profileUrl: "https://github.com/amanpujara",
+    githubUrl: "https://github.com/amanpujara333-png",
+    profileUrl: "https://github.com/amanpujara333-png",
     liveDemoUrl: "",
     hasLiveDemo: false,
     problem:
@@ -115,8 +115,8 @@ export const projectsData = [
     shortDescription:
       "Full-stack CRUD application connecting a React frontend with a Spring Boot REST API and MySQL database.",
     techStack: ["Java", "Spring Boot", "React", "MySQL", "REST APIs"],
-    githubUrl: "https://github.com/amanpujara",
-    profileUrl: "https://github.com/amanpujara",
+    githubUrl: "https://github.com/amanpujara333-png",
+    profileUrl: "https://github.com/amanpujara333-png",
     liveDemoUrl: "",
     hasLiveDemo: false,
     problem:

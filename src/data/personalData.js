@@ -7,7 +7,7 @@ export const personalData = {
   statusBadge: "Currently Learning & Building",
   location: "Dehradun, India",
   email: "amanpujara.dev@gmail.com", // Editable placeholder
-  githubUrl: "https://github.com/amanpujara",
+  githubUrl: "https://github.com/amanpujara333-png",
   linkedinUrl: "https://linkedin.com/in/amanpujara", // Editable placeholder
   resumePath: "/resume.pdf",
   careerFocus: [
