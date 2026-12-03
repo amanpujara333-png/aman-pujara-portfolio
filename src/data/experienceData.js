@@ -27,6 +27,53 @@ export const experienceData = [
     ],
     transitionTitle: "Career Transition to Software Development",
     transitionNote:
-      "After gaining valuable exposure to corporate publishing workflows and XML-based content production at Aptara, I decided to focus on my long-term career direction in software development. I completed my notice period and transitioned towards building my technical skills and pursuing opportunities in the software development field."
+      "After gaining valuable exposure to corporate publishing workflows and XML-based content production at Aptara, I decided to focus on my long-term career direction in software development and transitioned towards building full-stack engineering skills."
+  }
+];
+
+export const journeyTimeline = [
+  {
+    id: "bca-education",
+    type: "Education",
+    title: "Bachelor of Computer Applications (BCA)",
+    organization: "Graphic Era (Deemed to be University), Dehradun",
+    period: "2023 – 2026",
+    badge: "CGPA: 7.5",
+    summary:
+      "Built core computer science fundamentals across object-oriented programming (Java), DBMS, data structures, computer networks, operating systems, and web development.",
+    highlights: ["Java & OOP", "DBMS & SQL", "Data Structures", "Web Technologies"]
+  },
+  {
+    id: "bpo-experience",
+    type: "Corporate Experience",
+    title: "Customer Support & Operations (BPO)",
+    organization: "Previous BPO Experience",
+    period: "Prior Corporate Role",
+    badge: "Communication & Process",
+    summary:
+      "Worked in a fast-paced BPO environment handling client/customer interactions, resolving queries under SLA timelines, and maintaining clear documentation.",
+    highlights: ["Client Communication", "Problem Resolution", "Time Management", "Process Adherence"]
+  },
+  {
+    id: "aptara-experience",
+    type: "Corporate Experience",
+    title: "Content Publishing & XML Workflow Associate",
+    organization: "Aptara (PPC Department)",
+    period: "3 Months",
+    badge: "XML & Publishing QA",
+    summary:
+      "Processed structured XML journal publications, verified formatting and markup standards, and collaborated with corporate production teams to meet strict deadlines.",
+    highlights: ["XML Workflows", "Structured Content", "Quality Checking", "Deadline Delivery"]
+  },
+  {
+    id: "fullstack-journey",
+    type: "Current Focus",
+    title: "Full Stack Software Development Journey",
+    organization: "Independent Projects & Continuous Learning • Greater Noida",
+    period: "Ongoing",
+    badge: "Actively Seeking Roles",
+    summary:
+      "Building practical full-stack applications with Java, Spring Boot, REST APIs, MySQL, React, and Tailwind CSS while practicing DSA and SQL problem-solving.",
+    highlights: ["Java & Spring Boot", "React & Tailwind CSS", "MySQL & MongoDB", "REST APIs"]
   }
 ];

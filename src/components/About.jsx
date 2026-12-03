@@ -55,9 +55,9 @@ export default function About() {
               </div>
 
               <div className="glass-card p-4 rounded-xl text-center">
-                <div className="text-xl font-bold text-blue-400">Aptara (3 Mos)</div>
+                <div className="text-xl font-bold text-indigo-400">BPO &amp; Aptara</div>
                 <div className="text-xs text-slate-400 light:text-slate-600 font-mono mt-1">
-                  PPC Dept • XML Publishing
+                  Corporate &amp; XML Publishing
                 </div>
               </div>
 

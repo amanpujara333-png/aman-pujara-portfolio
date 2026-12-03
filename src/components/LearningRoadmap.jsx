@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { BookOpen, CheckCircle2, ArrowDown, ChevronRight, Sparkles, Terminal } from 'lucide-react';
+import { CheckCircle2, ArrowDown, ChevronRight, Sparkles, Terminal } from 'lucide-react';
 import { learningRoadmap } from '../data/learningData';
 
 export default function LearningRoadmap() {
