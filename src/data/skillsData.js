@@ -1,108 +1,131 @@
 export const skillsCategories = [
   {
-    category: "Languages",
-    iconName: "Code2",
+    category: "Frontend",
+    iconName: "Layout",
+    accent: "text-sky-400",
+    description: "Building responsive, accessible, and interactive user interfaces.",
     skills: [
       {
-        name: "Java",
-        level: "Core Java, OOP & Collections",
-        color: "text-amber-400",
-        badge: "Backend Focus",
-        tooltip: "Strong foundation in Core Java, Object-Oriented Programming (Encapsulation, Inheritance, Polymorphism), Java Collections API, and Exception Handling."
+        name: "HTML",
+        summary: "Semantic markup & document structure",
+        context: "Structuring clean, accessible web pages with semantic HTML5 elements."
+      },
+      {
+        name: "CSS",
+        summary: "Flexbox, Grid & responsive layouts",
+        context: "Crafting responsive layouts, animations, and cross-browser styling."
       },
       {
         name: "JavaScript",
-        level: "ES6+, DOM & Async Code",
-        color: "text-yellow-400",
-        badge: "Frontend Logic",
-        tooltip: "Modern JavaScript (ES6+), Arrow functions, Promises, Async/Await, DOM manipulation, and reactive UI logic."
+        summary: "ES6+, DOM & async programming",
+        context: "Implementing interactive client-side logic, API calls, and state updates."
       },
-      {
-        name: "SQL",
-        level: "Queries, Joins & Aggregations",
-        color: "text-cyan-400",
-        badge: "Database",
-        tooltip: "Writing complex SELECT queries, INNER/LEFT joins, GROUP BY aggregations, subqueries, and relational schema normalization."
-      }
-    ]
-  },
-  {
-    category: "Frontend",
-    iconName: "Layout",
-    skills: [
       {
         name: "React",
-        level: "Components, Hooks & State",
-        color: "text-sky-400",
-        badge: "UI Library",
-        tooltip: "Building modular React components, custom hooks, useState/useEffect state management, and REST API integration."
-      },
-      {
-        name: "HTML & CSS",
-        level: "Semantic Structure & Flexbox/Grid",
-        color: "text-orange-400",
-        badge: "Markup & Layout",
-        tooltip: "Semantic HTML5 tags, CSS flexbox & grid responsive layouts, CSS variables, and modern web styling practices."
+        summary: "Components, hooks & SPA architecture",
+        context: "Building modular single-page applications with hooks, routing, and state management."
       },
       {
         name: "Tailwind CSS",
-        level: "Utility Styling & Dark Mode",
-        color: "text-teal-400",
-        badge: "CSS Framework",
-        tooltip: "Mobile-first utility styling, custom theme tokens, dark/light mode toggling, glassmorphism effects, and responsive breakpoints."
+        summary: "Utility-first styling & design systems",
+        context: "Rapidly styling dark/light responsive interfaces with consistent spacing and tokens."
       }
     ]
   },
   {
     category: "Backend",
     iconName: "Server",
+    accent: "text-emerald-400",
+    description: "Developing server-side business logic and structured web APIs.",
     skills: [
       {
+        name: "Java",
+        summary: "Core Java, OOP & Collections",
+        context: "Object-oriented programming, collections framework, exception handling, and DSA practice."
+      },
+      {
         name: "Spring Boot",
-        level: "REST Controllers & JPA",
-        color: "text-emerald-400",
-        badge: "Backend Framework",
-        tooltip: "Building Java Web APIs using Spring MVC, REST Controllers (@RestController), Dependency Injection (@Autowired), and Spring Data JPA repositories."
+        summary: "Controllers, JPA & Spring Security",
+        context: "Building backend services with Spring Boot, Spring Data JPA, and JWT authentication."
+      },
+      {
+        name: "REST APIs",
+        summary: "HTTP endpoints & JSON integration",
+        context: "Designing CRUD endpoints, request validation, and connecting React frontends to Java backends."
       }
     ]
   },
   {
     category: "Database",
     iconName: "Database",
+    accent: "text-cyan-400",
+    description: "Modeling and querying relational and document databases.",
     skills: [
       {
         name: "MySQL",
-        level: "Relational Schemas & Keys",
-        color: "text-blue-400",
-        badge: "Relational DB",
-        tooltip: "Relational database modeling, 3NF normalization, primary/foreign key constraints, DDL/DML scripts, and workbench administration."
+        summary: "Relational schemas, keys & JDBC",
+        context: "Designing normalized tables, foreign-key relationships, and integrating with Spring Boot and JDBC."
       },
       {
         name: "MongoDB",
-        level: "Document Storage Basics",
-        color: "text-green-400",
-        badge: "NoSQL DB",
-        tooltip: "Storing semi-structured JSON-like document data, collections, BSON documents, and basic query operations."
+        summary: "Document collections & NoSQL basics",
+        context: "Working with document-oriented storage, collections, and flexible data models."
+      },
+      {
+        name: "SQL",
+        summary: "Joins, aggregations & queries",
+        context: "Writing SELECT queries, JOINs, GROUP BY aggregations, and subqueries for data analysis."
       }
     ]
   },
   {
-    category: "Tools & Content Tech",
+    category: "Tools",
     iconName: "Wrench",
+    accent: "text-amber-400",
+    description: "Everyday development, build, and version control tooling.",
     skills: [
       {
-        name: "Git & GitHub",
-        level: "Version Control & Workflow",
-        color: "text-orange-500",
-        badge: "Version Control",
-        tooltip: "Version control workflows, branching, commits, repository management, and GitHub open-source collaboration."
+        name: "Git",
+        summary: "Branching, commits & version history",
+        context: "Tracking code changes, managing branches, and maintaining clean commit histories."
       },
       {
+        name: "GitHub",
+        summary: "Remote repositories & collaboration",
+        context: "Hosting project repositories, managing remotes, and sharing codebases."
+      },
+      {
+        name: "VS Code",
+        summary: "Primary editor & debugging workflow",
+        context: "Daily development across React, JavaScript, Python, and Java projects."
+      },
+      {
+        name: "Maven",
+        summary: "Java dependency & build management",
+        context: "Managing Spring Boot dependencies, pom.xml configurations, and project builds."
+      }
+    ]
+  },
+  {
+    category: "Additional Experience",
+    iconName: "FileCode2",
+    accent: "text-indigo-400",
+    description: "Corporate publishing and structured content quality skills from Aptara.",
+    skills: [
+      {
         name: "XML",
-        level: "Structured Content & DTD",
-        color: "text-rose-400",
-        badge: "Professional Experience",
-        tooltip: "Professional experience at Aptara processing structured XML data, validating against DTD/Schemas, and managing digital publishing pipelines."
+        summary: "Structured markup & formatting",
+        context: "Experience working with XML structure and formatting in journal publishing workflows."
+      },
+      {
+        name: "Structured Content Publishing",
+        summary: "Journal & production workflows",
+        context: "Compiling and processing structured publication content in the PPC Department at Aptara."
+      },
+      {
+        name: "Quality Checking",
+        summary: "Standards verification & accuracy",
+        context: "Validating deliverables against publishing standards and meeting production deadlines."
       }
     ]
   }

@@ -1,24 +1,53 @@
 export const personalData = {
   name: "Aman Pujara",
-  title: "BCA Graduate & Aspiring Software Developer",
-  headline: "BCA Graduate Building Toward Software Development",
-  supportingText:
-    "I currently work in content publishing at Aptara and am developing my software engineering skills through Java, SQL, Spring Boot, React, and practical application projects.",
-  statusBadge: "Currently Learning & Building",
-  location: "Dehradun, India",
-  email: "amanpujara.dev@gmail.com", // Editable placeholder
+  roleTitle: "Full Stack Developer Aspirant",
+  headline: "Full Stack Developer Aspirant | Java | React | Spring Boot | JavaScript",
+  statusBadge: "BCA Graduate | Learning Full Stack Development | Actively Seeking Software Development Opportunities",
+  shortStatus: "Open to Software Development Roles",
+  location: "Greater Noida, Uttar Pradesh, India",
+  email: "amanpujara333@gmail.com",
+  githubUsername: "amanpujara333-png",
   githubUrl: "https://github.com/amanpujara333-png",
-  linkedinUrl: "https://linkedin.com/in/amanpujara", // Editable placeholder
-  resumePath: "/resume.pdf",
-  careerFocus: [
-    { title: "Java Backend", desc: "Spring Boot, REST APIs, OOP Architecture" },
-    { title: "SQL & Databases", desc: "Relational Modeling, MySQL, Queries & Indexing" },
-    { title: "Full Stack Development", desc: "React, Tailwind CSS, Modern JavaScript" },
-    { title: "Software Engineering", desc: "Git Version Control, Clean Code, Data Structures" }
+  linkedinUrl: "https://www.linkedin.com/in/aman-pujara3742/",
+  resumePath: `${import.meta.env.BASE_URL}resume.pdf`,
+  profileImage: `${import.meta.env.BASE_URL}profile.jpg`,
+  heroIntro: [
+    "I am a BCA graduate and an aspiring Full Stack Developer passionate about building practical, scalable and user-focused web applications.",
+    "With previous MNC experience at Aptara in content publishing and XML-based workflows, I developed a strong understanding of structured content, technical processes and working in a professional environment.",
+    "Currently, I am strengthening my development skills through hands-on projects and learning Full Stack Development, with a focus on Java, Spring Boot, React and modern web technologies. Based in Greater Noida, I am actively looking for opportunities where I can contribute, learn and grow as a software developer."
   ],
-  bioStory: [
-    "I hold a Bachelor of Computer Applications (BCA) degree from Graphic Era University, Dehradun. My academic foundation gave me strong fundamentals in computer science, logic building, and database management.",
-    "Currently, I work at Aptara in Content Publishing and XML technology. In this role, I manage structured content processing, document validation, XML data workflows, and quality assurance. This experience has honed my detail orientation, schema discipline, and systematic problem-solving skills.",
-    "Driven by my passion for software engineering, I am actively building end-to-end applications using Java, SQL, Spring Boot, and React. My goal is to transition full-time into a Software Developer / Java Backend / Full Stack role where I can build reliable, scalable systems."
-  ]
+  careerFocus: [
+    {
+      title: "Backend Engineering",
+      desc: "Building structured REST APIs and server-side logic with Java and Spring Boot."
+    },
+    {
+      title: "Frontend Development",
+      desc: "Creating responsive, interactive user interfaces using React, JavaScript, HTML, CSS, and Tailwind CSS."
+    },
+    {
+      title: "Database-Driven Apps",
+      desc: "Designing schemas and writing queries across relational (MySQL) and NoSQL (MongoDB) databases."
+    },
+    {
+      title: "Structured Workflows",
+      desc: "Applying corporate XML quality standards, attention to detail, and Git version control to software projects."
+    }
+  ],
+  aboutParagraphs: [
+    "I am a Bachelor of Computer Applications (BCA) graduate from Graphic Era (Deemed to be University), Dehradun (2023 – 2026), where I built my foundation in computer science, object-oriented programming, databases, and web technologies.",
+    "Following my degree, I gained three months of corporate experience at Aptara in the PPC Department, working with XML-based content publishing workflows and structured journal publications. That experience sharpened my attention to detail, quality checking discipline, and ability to meet deadlines in an MNC environment.",
+    "Today, I am based in Greater Noida and focused on Full Stack Development—combining backend engineering in Java and Spring Boot with modern React interfaces and database-driven applications. I am actively building real-world projects and seeking entry-level or trainee software development opportunities where I can contribute and keep growing."
+  ],
+  opportunities: {
+    heading: "Currently Exploring Opportunities",
+    description:
+      "I'm currently based in Greater Noida and actively looking for opportunities in software development, Java development, Full Stack Development and software engineering trainee roles. I am eager to apply my programming knowledge, learn from experienced developers and contribute to meaningful projects.",
+    targetRoles: [
+      "Software Developer",
+      "Full Stack Developer",
+      "Java Developer",
+      "Software Engineering Trainee"
+    ]
+  }
 };

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FileText, Download, ExternalLink, Eye, AlertCircle, X } from 'lucide-react';
+import { FileText, Download, ExternalLink, Eye, X } from 'lucide-react';
 import { personalData } from '../data/personalData';
 
 export default function ResumeSection() {
@@ -46,15 +46,8 @@ export default function ResumeSection() {
                 Curriculum Vitae & <span className="gradient-text">Professional Summary</span>
               </h3>
               <p className="text-sm sm:text-base text-slate-300 light:text-slate-700 leading-relaxed max-w-2xl">
-                Review my academic foundation, Aptara content publishing / XML experience, Java projects, and database skills.
+                Review my BCA academic background, Aptara XML publishing experience, full-stack projects, and technical certifications.
               </p>
-
-              <div className="p-3.5 rounded-xl bg-slate-950/80 light:bg-slate-200/80 border border-slate-800 light:border-slate-300 text-xs font-mono text-slate-400 light:text-slate-600 flex items-start gap-2 max-w-xl">
-                <AlertCircle className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                <span>
-                  The button points directly to <code className="text-cyan-400">public/resume.pdf</code>. Replace this file with your physical resume PDF to keep it updated.
-                </span>
-              </div>
             </div>
 
             {/* Right Buttons */}

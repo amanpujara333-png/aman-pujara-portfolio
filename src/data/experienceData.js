@@ -1,26 +1,32 @@
 export const experienceData = [
   {
-    id: "aptara-xml",
+    id: "aptara-ppc",
     company: "Aptara",
-    role: "Content Publishing / XML Specialist",
-    period: "Present", // Editable date placeholder
-    location: "India",
-    type: "Full-Time",
-    badge: "Professional Experience",
+    department: "PPC Department",
+    role: "Content Publishing & XML Workflow Associate",
+    duration: "3 Months",
+    employmentStatus: "Former Employee",
+    location: "India (MNC Corporate Environment)",
+    badge: "Former Employee • 3 Months",
     summary:
-      "Managing structured content transformations, XML-based publishing workflows, document schema validation, and digital publishing quality control.",
+      "Worked in the PPC Department handling XML-based content publishing workflows, compiling and processing structured journal content, and maintaining strict publishing quality standards within deadline-driven teams.",
     responsibilities: [
-      "Process and transform structured XML content to adhere to strict document type definitions (DTDs) and XML schemas.",
-      "Execute quality control verification routines across multi-format publishing deliverables to ensure data integrity.",
-      "Work with digital publishing tools and validation scripts to streamline content conversion pipelines.",
-      "Collaborate with editorial and technical teams to resolve schema validation errors and maintain high production standards."
+      "Worked in the PPC Department managing XML-based content publishing workflows.",
+      "Compiled and processed code and structured content as part of digital publishing pipelines.",
+      "Handled different types of academic journals and structured publication content.",
+      "Worked closely with XML structure, formatting rules, and publishing standards.",
+      "Performed thorough quality checks to ensure content accuracy and formatting consistency.",
+      "Collaborated with professional teams to meet production schedules and workflow deadlines."
     ],
-    transferableSkills: [
-      "Structured Schema & DTD Discipline",
-      "Systematic Quality Assurance",
-      "Workflow & Pipeline Execution",
-      "Data Integrity & Error Debugging"
+    valueGained: [
+      "Attention to Detail",
+      "Structured Data & XML Understanding",
+      "Quality Checking",
+      "Technical Workflow Discipline",
+      "MNC Team Collaboration"
     ],
-    note: "All dates and specific internal tool names can easily be updated in src/data/experienceData.js"
+    transitionTitle: "Career Transition to Software Development",
+    transitionNote:
+      "After gaining valuable exposure to corporate publishing workflows and XML-based content production at Aptara, I decided to focus on my long-term career direction in software development. I completed my notice period and transitioned towards building my technical skills and pursuing opportunities in the software development field."
   }
 ];

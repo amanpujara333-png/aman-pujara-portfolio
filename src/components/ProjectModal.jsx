@@ -7,8 +7,7 @@ import {
   AlertCircle,
   Lightbulb,
   Cpu,
-  Layers,
-  Wrench
+  Layers
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
 
@@ -170,17 +169,19 @@ export default function ProjectModal({ project, onClose }) {
 
           {/* Modal Footer CTA */}
           <div className="p-6 bg-slate-950/90 light:bg-slate-50 border-t border-slate-800 light:border-slate-200 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs sm:text-sm shadow-md transition-colors"
-              >
-                <GithubIcon className="w-4 h-4" /> View GitHub Repository
-              </a>
+            <div className="flex flex-wrap items-center gap-3">
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs sm:text-sm shadow-md transition-colors"
+                >
+                  <GithubIcon className="w-4 h-4" /> View GitHub Repository
+                </a>
+              )}
 
-              {project.hasLiveDemo && project.liveDemoUrl ? (
+              {project.hasLiveDemo && project.liveDemoUrl && (
                 <a
                   href={project.liveDemoUrl}
                   target="_blank"
@@ -189,16 +190,12 @@ export default function ProjectModal({ project, onClose }) {
                 >
                   <ExternalLink className="w-4 h-4 text-cyan-400" /> Live Demo
                 </a>
-              ) : (
-                <span className="text-xs text-slate-400 font-mono italic">
-                  [Live Demo link ready upon Vercel/Cloud host deploy]
-                </span>
               )}
             </div>
 
             <button
               onClick={onClose}
-              className="px-4 py-2 rounded-xl text-xs font-semibold text-slate-400 hover:text-slate-200 transition-colors"
+              className="px-4 py-2 rounded-xl text-xs font-semibold text-slate-400 hover:text-slate-200 light:hover:text-slate-800 transition-colors"
             >
               Close Window
             </button>

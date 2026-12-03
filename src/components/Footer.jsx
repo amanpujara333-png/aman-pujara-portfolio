@@ -26,7 +26,7 @@ export default function Footer() {
                 {personalData.name}
               </h4>
               <p className="text-xs text-slate-400 font-mono">
-                BCA Graduate | Aspiring Software Developer
+                {personalData.roleTitle} • Greater Noida, India
               </p>
             </div>
           </div>
